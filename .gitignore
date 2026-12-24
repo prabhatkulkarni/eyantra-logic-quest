@@ -1,0 +1,53 @@
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+*.tmp
+
+# Backup copies (including Quartus .bak1, .bak2, etc.)
+*.bak*
+
+# Intel Quartus generated databases, incremental builds and output files
+**/db/
+**/incremental_db/
+**/output_files/
+*.qws
+*.qmsg
+*.smsg
+*.rpt
+*.sof
+*.pof
+*.jic
+*.rbf
+*.jdi
+*.pin
+*.sld
+*.qdb
+*.cdb
+*.hdb
+*.rdb
+*.ddb
+*.idb
+*.ammdb
+*.logdb
+*.qpg
+*.qtl
+
+# ModelSim / Questa generated simulation libraries and runtime artifacts
+**/simulation/modelsim/rtl_work/
+**/simulation/modelsim/gate_work/
+**/simulation/modelsim/work/
+**/simulation/modelsim/modelsim.ini
+**/simulation/modelsim/msim_transcript
+**/simulation/modelsim/transcript
+**/simulation/modelsim/*.wlf
+**/simulation/modelsim/*.vstf
+**/simulation/modelsim/*.sft
+**/simulation/modelsim/*.vo
+**/simulation/modelsim/*.xrf
+**/simulation/modelsim/wlf*
+
+# Keep source files, Quartus project settings, .do scripts, memory images
+# (.hex/.mif), and saved simulation result text files under version control.
