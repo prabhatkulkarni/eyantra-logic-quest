@@ -1,0 +1,92 @@
+|t1a_fs_pwm_bdf
+clk_50MHz => clk_50MHz.IN1
+reset_n => reset_n.IN2
+pulse_width[0] => pulse_width[0].IN1
+pulse_width[1] => pulse_width[1].IN1
+pulse_width[2] => pulse_width[2].IN1
+pulse_width[3] => pulse_width[3].IN1
+pulse_width[4] => pulse_width[4].IN1
+clk_5MHz <= clk_5MHz.DB_MAX_OUTPUT_PORT_TYPE
+clk_500Hz <= pwm_generator:inst2.clk_500Hz
+pwm_signal <= pwm_generator:inst2.pwm_signal
+
+
+|t1a_fs_pwm_bdf|frequency_scaling:inst1
+clk_50MHz => clk_5MHz~reg0.CLK
+clk_50MHz => count[0].CLK
+clk_50MHz => count[1].CLK
+clk_50MHz => count[2].CLK
+reset_n => clk_5MHz~reg0.ACLR
+reset_n => count[0].ACLR
+reset_n => count[1].ACLR
+reset_n => count[2].PRESET
+clk_5MHz <= clk_5MHz~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|t1a_fs_pwm_bdf|pwm_generator:inst2
+clk_5MHz => clk_500Hz~reg0.CLK
+clk_5MHz => pwm_counter[0].CLK
+clk_5MHz => pwm_counter[1].CLK
+clk_5MHz => pwm_counter[2].CLK
+clk_5MHz => pwm_counter[3].CLK
+clk_5MHz => pwm_counter[4].CLK
+clk_5MHz => pwm_counter[5].CLK
+clk_5MHz => pwm_counter[6].CLK
+clk_5MHz => pwm_counter[7].CLK
+clk_5MHz => pwm_counter[8].CLK
+clk_5MHz => pwm_counter[9].CLK
+clk_5MHz => pwm_counter[10].CLK
+clk_5MHz => pwm_counter[11].CLK
+clk_5MHz => pwm_counter[12].CLK
+clk_5MHz => pwm_counter[13].CLK
+clk_5MHz => counter_500Hz[0].CLK
+clk_5MHz => counter_500Hz[1].CLK
+clk_5MHz => counter_500Hz[2].CLK
+clk_5MHz => counter_500Hz[3].CLK
+clk_5MHz => counter_500Hz[4].CLK
+clk_5MHz => counter_500Hz[5].CLK
+clk_5MHz => counter_500Hz[6].CLK
+clk_5MHz => counter_500Hz[7].CLK
+clk_5MHz => counter_500Hz[8].CLK
+clk_5MHz => counter_500Hz[9].CLK
+clk_5MHz => counter_500Hz[10].CLK
+clk_5MHz => counter_500Hz[11].CLK
+clk_5MHz => counter_500Hz[12].CLK
+reset_n => clk_500Hz~reg0.ACLR
+reset_n => pwm_counter[0].PRESET
+reset_n => pwm_counter[1].PRESET
+reset_n => pwm_counter[2].PRESET
+reset_n => pwm_counter[3].PRESET
+reset_n => pwm_counter[4].ACLR
+reset_n => pwm_counter[5].ACLR
+reset_n => pwm_counter[6].ACLR
+reset_n => pwm_counter[7].ACLR
+reset_n => pwm_counter[8].PRESET
+reset_n => pwm_counter[9].PRESET
+reset_n => pwm_counter[10].PRESET
+reset_n => pwm_counter[11].ACLR
+reset_n => pwm_counter[12].ACLR
+reset_n => pwm_counter[13].PRESET
+reset_n => counter_500Hz[0].PRESET
+reset_n => counter_500Hz[1].PRESET
+reset_n => counter_500Hz[2].PRESET
+reset_n => counter_500Hz[3].ACLR
+reset_n => counter_500Hz[4].ACLR
+reset_n => counter_500Hz[5].ACLR
+reset_n => counter_500Hz[6].ACLR
+reset_n => counter_500Hz[7].PRESET
+reset_n => counter_500Hz[8].PRESET
+reset_n => counter_500Hz[9].PRESET
+reset_n => counter_500Hz[10].ACLR
+reset_n => counter_500Hz[11].ACLR
+reset_n => counter_500Hz[12].PRESET
+reset_n => pwm_signal.OUTPUTSELECT
+pulse_width[0] => Mult0.IN13
+pulse_width[1] => Mult0.IN12
+pulse_width[2] => Mult0.IN11
+pulse_width[3] => Mult0.IN10
+pulse_width[4] => Mult0.IN9
+clk_500Hz <= clk_500Hz~reg0.DB_MAX_OUTPUT_PORT_TYPE
+pwm_signal <= pwm_signal.DB_MAX_OUTPUT_PORT_TYPE
+
+

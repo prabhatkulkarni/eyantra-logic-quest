@@ -1,0 +1,2 @@
+e-Yantra Task 1B Simulation Result
+Status: ALL TESTS PASSED (0 Faulty Instructions)

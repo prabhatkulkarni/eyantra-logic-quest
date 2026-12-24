@@ -1,0 +1,108 @@
+Info: Start Nativelink Simulation process
+
+========= EDA Simulation Settings =====================
+
+Sim Mode              :  Gate
+Family                :  cycloneive
+Quartus root          :  /home/prabhat-kulkarni/fgpa/quartus/linux64/
+Quartus sim root      :  /home/prabhat-kulkarni/fgpa/quartus/eda/sim_lib
+Simulation Tool       :  modelsim-altera
+Simulation Language   :  verilog
+Simulation Mode       :  GUI
+Sim Output File       :  t1a_fs_pwm.vo
+Sim SDF file          :  t1a_fs_pwm__verilog.sdo
+Sim dir               :  simulation/modelsim
+
+=======================================================
+
+Info: Starting NativeLink simulation with ModelSim-Altera software
+Sourced NativeLink script /home/prabhat-kulkarni/fgpa/quartus/common/tcl/internal/nativelink/modelsim.tcl
+Warning: File t1a_fs_pwm_run_msim_gate_verilog.do already exists - backing up current file as t1a_fs_pwm_run_msim_gate_verilog.do.bak11
+Probing transcript
+ModelSim-Altera Info: # do t1a_fs_pwm_run_msim_gate_verilog.do
+ModelSim-Altera Info: # if {[file exists gate_work]} {
+ModelSim-Altera Info: # 	vdel -lib gate_work -all
+ModelSim-Altera Info: # }
+ModelSim-Altera Info: # vlib gate_work
+ModelSim-Altera Info: # vmap work gate_work
+ModelSim-Altera Info: # Model Technology ModelSim - Intel FPGA Edition vmap 2020.1 Lib Mapping Utility 2020.02 Feb 28 2020
+ModelSim-Altera Info: # vmap work gate_work 
+ModelSim-Altera Info: # Copying /home/prabhat-kulkarni/fgpa/modelsim_ase/linuxaloem/../modelsim.ini to modelsim.ini
+ModelSim-Altera Info: # Modifying modelsim.ini
+ModelSim-Altera Info: # 
+ModelSim-Altera Info: # vlog -vlog01compat -work work +incdir+. {t1a_fs_pwm.vo}
+ModelSim-Altera Info: # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+ModelSim-Altera Info: # Start time: 05:04:24 on Oct 02,2026
+ModelSim-Altera Info: # vlog -reportprogress 300 -vlog01compat -work work "+incdir+." t1a_fs_pwm.vo 
+ModelSim-Altera Info: # -- Compiling module t1a_fs_pwm_bdf
+ModelSim-Altera Info: # -- Compiling module hard_block
+ModelSim-Altera Info: # 
+ModelSim-Altera Info: # Top level modules:
+ModelSim-Altera Info: # 	t1a_fs_pwm_bdf
+ModelSim-Altera Info: # End time: 05:04:24 on Oct 02,2026, Elapsed time: 0:00:00
+ModelSim-Altera Info: # Errors: 0, Warnings: 0
+ModelSim-Altera Info: # 
+ModelSim-Altera Info: # vlog -vlog01compat -work work +incdir+/home/prabhat-kulkarni/Project/FPGA/lq_6900_task1a/test {/home/prabhat-kulkarni/Project/FPGA/lq_6900_task1a/test/tb.v}
+ModelSim-Altera Info: # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+ModelSim-Altera Info: # Start time: 05:04:24 on Oct 02,2026
+ModelSim-Altera Info: # vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/prabhat-kulkarni/Project/FPGA/lq_6900_task1a/test" /home/prabhat-kulkarni/Project/FPGA/lq_6900_task1a/test/tb.v 
+ModelSim-Altera Info: # -- Compiling module tb
+ModelSim-Altera Info: # 
+ModelSim-Altera Info: # Top level modules:
+ModelSim-Altera Info: # 	tb
+ModelSim-Altera Info: # End time: 05:04:24 on Oct 02,2026, Elapsed time: 0:00:00
+ModelSim-Altera Info: # Errors: 0, Warnings: 0
+ModelSim-Altera Info: # vlog -vlog01compat -work work +incdir+/home/prabhat-kulkarni/Project/FPGA/lq_6900_task1a/code {/home/prabhat-kulkarni/Project/FPGA/lq_6900_task1a/code/t1a_fs_pwm_bdf.v}
+ModelSim-Altera Info: # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+ModelSim-Altera Info: # Start time: 05:04:24 on Oct 02,2026
+ModelSim-Altera Info: # vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/prabhat-kulkarni/Project/FPGA/lq_6900_task1a/code" /home/prabhat-kulkarni/Project/FPGA/lq_6900_task1a/code/t1a_fs_pwm_bdf.v 
+ModelSim-Altera Info: # -- Compiling module t1a_fs_pwm_bdf
+ModelSim-Altera Info: # 
+ModelSim-Altera Info: # Top level modules:
+ModelSim-Altera Info: # 	t1a_fs_pwm_bdf
+ModelSim-Altera Info: # End time: 05:04:24 on Oct 02,2026, Elapsed time: 0:00:00
+ModelSim-Altera Info: # Errors: 0, Warnings: 0
+ModelSim-Altera Info: # vlog -vlog01compat -work work +incdir+/home/prabhat-kulkarni/Project/FPGA/lq_6900_task1a/code {/home/prabhat-kulkarni/Project/FPGA/lq_6900_task1a/code/frequency_scaling.v}
+ModelSim-Altera Info: # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+ModelSim-Altera Info: # Start time: 05:04:24 on Oct 02,2026
+ModelSim-Altera Info: # vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/prabhat-kulkarni/Project/FPGA/lq_6900_task1a/code" /home/prabhat-kulkarni/Project/FPGA/lq_6900_task1a/code/frequency_scaling.v 
+ModelSim-Altera Info: # -- Compiling module frequency_scaling
+ModelSim-Altera Info: # 
+ModelSim-Altera Info: # Top level modules:
+ModelSim-Altera Info: # 	frequency_scaling
+ModelSim-Altera Info: # End time: 05:04:24 on Oct 02,2026, Elapsed time: 0:00:00
+ModelSim-Altera Info: # Errors: 0, Warnings: 0
+ModelSim-Altera Info: # vlog -vlog01compat -work work +incdir+/home/prabhat-kulkarni/Project/FPGA/lq_6900_task1a/code {/home/prabhat-kulkarni/Project/FPGA/lq_6900_task1a/code/pwm_generator.v}
+ModelSim-Altera Info: # Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+ModelSim-Altera Info: # Start time: 05:04:24 on Oct 02,2026
+ModelSim-Altera Info: # vlog -reportprogress 300 -vlog01compat -work work "+incdir+/home/prabhat-kulkarni/Project/FPGA/lq_6900_task1a/code" /home/prabhat-kulkarni/Project/FPGA/lq_6900_task1a/code/pwm_generator.v 
+ModelSim-Altera Info: # -- Compiling module pwm_generator
+ModelSim-Altera Info: # 
+ModelSim-Altera Info: # Top level modules:
+ModelSim-Altera Info: # 	pwm_generator
+ModelSim-Altera Info: # End time: 05:04:24 on Oct 02,2026, Elapsed time: 0:00:00
+ModelSim-Altera Info: # Errors: 0, Warnings: 0
+ModelSim-Altera Info: # 
+ModelSim-Altera Info: # vsim -t 1ps -L altera_ver -L cycloneive_ver -L gate_work -L work -voptargs="+acc"  tb
+ModelSim-Altera Info: # vsim -t 1ps -L altera_ver -L cycloneive_ver -L gate_work -L work -voptargs=""+acc"" tb 
+ModelSim-Altera Info: # Start time: 05:04:24 on Oct 02,2026
+ModelSim-Altera Info: # Loading work.tb
+ModelSim-Altera Info: # Loading work.t1a_fs_pwm_bdf
+ModelSim-Altera Info: # Loading work.frequency_scaling
+ModelSim-Altera Info: # Loading work.pwm_generator
+ModelSim-Altera Info: # 
+ModelSim-Altera Info: # add wave *
+ModelSim-Altera Info: # view structure
+ModelSim-Altera Info: # .main_pane.structure.interior.cs.body.struct
+ModelSim-Altera Info: # view signals
+ModelSim-Altera Info: # .main_pane.objects.interior.cs.body.tree
+ModelSim-Altera Info: # run -all
+ModelSim-Altera Info: # No errors encountered, congratulations!
+ModelSim-Altera Info: # Error(s) encountered, please check your design!
+ModelSim-Altera Info: # Error(s) encountered, please check your design!
+ModelSim-Altera Info: # Error(s) encountered, please check your design!
+ModelSim-Altera Info: # Break key hit
+ModelSim-Altera Info: # Break in Module tb at /home/prabhat-kulkarni/Project/FPGA/lq_6900_task1a/test/tb.v line 38
+ModelSim-Altera Info: # End time: 05:04:34 on Oct 02,2026, Elapsed time: 0:00:10
+ModelSim-Altera Info: # Errors: 0, Warnings: 0
+Info: NativeLink simulation flow was successful

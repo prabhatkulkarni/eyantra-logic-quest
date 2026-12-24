@@ -1,0 +1,62 @@
+// id_ex_reg.v - ID/EX Pipeline Register
+
+module id_ex_reg (
+    input             clk, reset,
+    input             FlushE,
+    // Data inputs
+    input      [31:0] RD1D, RD2D, ImmExtD, PCD, PCPlus4D,
+    input      [4:0]  Rs1D, Rs2D, RdD,
+    // Control inputs
+    input             RegWriteD,
+    input      [1:0]  ResultSrcD,
+    input             MemWriteD,
+    input             JumpD, BranchD,
+    input      [2:0]  ALUControlD,
+    input             ALUSrcD,
+    // Data outputs
+    output reg [31:0] RD1E, RD2E, ImmExtE, PCE, PCPlus4E,
+    output reg [4:0]  Rs1E, Rs2E, RdE,
+    // Control outputs
+    output reg        RegWriteE,
+    output reg [1:0]  ResultSrcE,
+    output reg        MemWriteE,
+    output reg        JumpE, BranchE,
+    output reg [2:0]  ALUControlE,
+    output reg        ALUSrcE
+);
+    always @(posedge clk or posedge reset) begin
+        if (reset || FlushE) begin
+            RD1E        <= 32'b0;
+            RD2E        <= 32'b0;
+            ImmExtE     <= 32'b0;
+            PCE         <= 32'b0;
+            PCPlus4E    <= 32'b0;
+            Rs1E        <= 5'b0;
+            Rs2E        <= 5'b0;
+            RdE         <= 5'b0;
+            RegWriteE   <= 1'b0;
+            ResultSrcE  <= 2'b0;
+            MemWriteE   <= 1'b0;
+            JumpE       <= 1'b0;
+            BranchE     <= 1'b0;
+            ALUControlE <= 3'b0;
+            ALUSrcE     <= 1'b0;
+        end else begin
+            RD1E        <= RD1D;
+            RD2E        <= RD2D;
+            ImmExtE     <= ImmExtD;
+            PCE         <= PCD;
+            PCPlus4E    <= PCPlus4D;
+            Rs1E        <= Rs1D;
+            Rs2E        <= Rs2D;
+            RdE         <= RdD;
+            RegWriteE   <= RegWriteD;
+            ResultSrcE  <= ResultSrcD;
+            MemWriteE   <= MemWriteD;
+            JumpE       <= JumpD;
+            BranchE     <= BranchD;
+            ALUControlE <= ALUControlD;
+            ALUSrcE     <= ALUSrcD;
+        end
+    end
+endmodule

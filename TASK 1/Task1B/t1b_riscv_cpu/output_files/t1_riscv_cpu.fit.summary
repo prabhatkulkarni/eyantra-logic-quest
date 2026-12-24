@@ -1,0 +1,16 @@
+Fitter Status : Successful - Sat Oct  3 14:08:29 2026
+Quartus Prime Version : 20.1.0 Build 711 06/05/2020 SJ Lite Edition
+Revision Name : t1_riscv_cpu
+Top-level Entity Name : t1_riscv_cpu
+Family : Cyclone IV E
+Device : EP4CE22F17C6
+Timing Models : Final
+Total logic elements : 4,601 / 22,320 ( 21 % )
+    Total combinational functions : 3,195 / 22,320 ( 14 % )
+    Dedicated logic registers : 3,104 / 22,320 ( 14 % )
+Total registers : 3104
+Total pins : 4 / 154 ( 3 % )
+Total virtual pins : 224
+Total memory bits : 0 / 608,256 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 132 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )

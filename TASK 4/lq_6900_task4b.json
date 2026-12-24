@@ -1,0 +1,583 @@
+{
+  "format": "LQ-TASK4B-REPORT",
+  "version": 3,
+  "teamId": "6900",
+  "createdAt": "2026-12-16T12:52:24.131Z",
+  "testerApp": {
+    "version": "1.1.0",
+    "platform": "linux",
+    "arch": "x64",
+    "fromSource": false,
+    "pcName": "prabhat-kulkarni-LOQ-15IRX10"
+  },
+  "fpga": "10CL025(Y|Z)/EP3C25/EP4CE22 (0x020F30DD)",
+  "usbBlaster": "USB-Blaster [1-9]",
+  "testDesign": {
+    "version": 4,
+    "connected": true
+  },
+  "result": {
+    "requiredChecks": 33,
+    "requiredPassed": 33,
+    "allPassed": true,
+    "failed": [],
+    "notChecked": [],
+    "passedNotConfirmed": []
+  },
+  "parts": [
+    {
+      "id": "fpga",
+      "title": "FPGA and clock",
+      "part": "DE0-Nano, Cyclone IV EP4CE22",
+      "status": "pass",
+      "note": "",
+      "checks": [
+        {
+          "id": "fpga.design",
+          "label": "The test design runs on the FPGA",
+          "optional": false,
+          "status": "pass",
+          "detail": "hw_test version 4",
+          "at": "2026-12-16T12:45:55.109Z",
+          "readingsShowWorking": true
+        },
+        {
+          "id": "fpga.clock",
+          "label": "The 50 MHz clock runs",
+          "optional": false,
+          "status": "pass",
+          "detail": "uptime counts up",
+          "at": "2026-12-16T12:45:55.110Z",
+          "readingsShowWorking": true
+        }
+      ]
+    },
+    {
+      "id": "leds",
+      "title": "DE0-Nano LEDs",
+      "part": "LED0 to LED7 on the DE0-Nano",
+      "status": "pass",
+      "note": "Yes,it is working nicely",
+      "checks": [
+        {
+          "id": "leds.all",
+          "label": "All 8 LEDs light up one after another",
+          "optional": false,
+          "status": "pass",
+          "detail": "confirmed by the tester",
+          "at": "2026-12-16T12:46:09.940Z",
+          "readingsShowWorking": true
+        }
+      ]
+    },
+    {
+      "id": "inputs",
+      "title": "DE0-Nano push buttons",
+      "part": "KEY0 and KEY1 on the DE0-Nano",
+      "status": "pass",
+      "note": "Yes , it can  be prerssed",
+      "checks": [
+        {
+          "id": "in.key0",
+          "label": "KEY0 press and release",
+          "optional": false,
+          "status": "pass",
+          "detail": "seen pressed and released",
+          "at": "2026-12-16T12:48:02.889Z",
+          "readingsShowWorking": true
+        },
+        {
+          "id": "in.key1",
+          "label": "KEY1 press and release",
+          "optional": false,
+          "status": "pass",
+          "detail": "seen pressed and released",
+          "at": "2026-12-16T12:46:27.128Z",
+          "readingsShowWorking": true
+        }
+      ]
+    },
+    {
+      "id": "rgb",
+      "title": "RGB LED",
+      "part": "LED1 on the PCB, green (LED_G) and blue (LED_B); red is not tested",
+      "status": "pass",
+      "note": "Yes it was get  controlled byt",
+      "checks": [
+        {
+          "id": "rgb.g",
+          "label": "Green button gives green",
+          "optional": false,
+          "status": "pass",
+          "detail": "confirmed by the tester",
+          "at": "2026-12-16T12:48:34.228Z",
+          "readingsShowWorking": true
+        },
+        {
+          "id": "rgb.b",
+          "label": "Blue button gives blue",
+          "optional": false,
+          "status": "pass",
+          "detail": "confirmed by the tester",
+          "at": "2026-12-16T12:48:38.308Z",
+          "readingsShowWorking": true
+        },
+        {
+          "id": "rgb.c",
+          "label": "Cyan button gives cyan (green and blue together)",
+          "optional": false,
+          "status": "pass",
+          "detail": "confirmed by the tester",
+          "at": "2026-12-16T12:48:41.529Z",
+          "readingsShowWorking": true
+        }
+      ]
+    },
+    {
+      "id": "line",
+      "title": "Line sensors",
+      "part": "Line sensor array on the DE0-Nano 2x13 header (ADC Analog_In4 to Analog_In0)",
+      "status": "pass",
+      "note": "",
+      "checks": [
+        {
+          "id": "line.ch4",
+          "label": "Output 1 (outer left) sees white and black",
+          "optional": false,
+          "status": "pass",
+          "detail": "lowest 936, highest 1951",
+          "at": "2026-12-16T12:49:17.403Z",
+          "readingsShowWorking": true
+        },
+        {
+          "id": "line.ch3",
+          "label": "Output 2 (left) sees white and black",
+          "optional": false,
+          "status": "pass",
+          "detail": "lowest 897, highest 1960",
+          "at": "2026-12-16T12:49:17.623Z",
+          "readingsShowWorking": true
+        },
+        {
+          "id": "line.ch2",
+          "label": "Output 3 (centre) sees white and black",
+          "optional": false,
+          "status": "pass",
+          "detail": "lowest 1142, highest 1958",
+          "at": "2026-12-16T12:49:04.413Z",
+          "readingsShowWorking": true
+        },
+        {
+          "id": "line.ch1",
+          "label": "Output 4 (right) sees white and black",
+          "optional": false,
+          "status": "pass",
+          "detail": "lowest 581, highest 1951",
+          "at": "2026-12-16T12:49:04.414Z",
+          "readingsShowWorking": true
+        },
+        {
+          "id": "line.ch0",
+          "label": "Output 5 (outer right) sees white and black",
+          "optional": false,
+          "status": "pass",
+          "detail": "lowest 939, highest 1959",
+          "at": "2026-12-16T12:49:04.415Z",
+          "readingsShowWorking": true
+        }
+      ]
+    },
+    {
+      "id": "ml",
+      "title": "Motor M1 and its encoder",
+      "part": "Motor on connector M1, driven by the motor driver (MD) channel A",
+      "status": "pass",
+      "note": "Yes ,  it moved forward and reverse .",
+      "checks": [
+        {
+          "id": "ml.count",
+          "label": "The encoder counts while the shaft turns",
+          "optional": false,
+          "status": "pass",
+          "detail": "count changed by -6322",
+          "at": "2026-12-16T12:49:32.842Z",
+          "readingsShowWorking": true
+        },
+        {
+          "id": "ml.sign",
+          "label": "Forward makes the count go up",
+          "optional": false,
+          "status": "pass",
+          "detail": "reverse: -6322",
+          "at": "2026-12-16T12:49:32.843Z",
+          "readingsShowWorking": null
+        },
+        {
+          "id": "ml.ab",
+          "label": "Both encoder signals (A and B) switch",
+          "optional": false,
+          "status": "pass",
+          "detail": "A 3243 pulses, B 3241 pulses",
+          "at": "2026-12-16T12:49:32.844Z",
+          "readingsShowWorking": true
+        },
+        {
+          "id": "ml.other",
+          "label": "The encoder on M2 stays still",
+          "optional": false,
+          "status": "pass",
+          "detail": "encoder on M2 moved 0",
+          "at": "2026-12-16T12:49:32.845Z",
+          "readingsShowWorking": null
+        },
+        {
+          "id": "ml.dir",
+          "label": "The shaft turned one way on Forward and the other way on Reverse",
+          "optional": false,
+          "status": "pass",
+          "detail": "confirmed by the tester",
+          "at": "2026-12-16T12:49:36.225Z",
+          "readingsShowWorking": true
+        }
+      ]
+    },
+    {
+      "id": "mr",
+      "title": "Motor M2 and its encoder",
+      "part": "Motor on connector M2, driven by the motor driver (MD) channel B",
+      "status": "pass",
+      "note": "",
+      "checks": [
+        {
+          "id": "mr.count",
+          "label": "The encoder counts while the shaft turns",
+          "optional": false,
+          "status": "pass",
+          "detail": "count changed by -6064",
+          "at": "2026-12-16T12:49:57.794Z",
+          "readingsShowWorking": true
+        },
+        {
+          "id": "mr.sign",
+          "label": "Forward makes the count go up",
+          "optional": false,
+          "status": "pass",
+          "detail": "reverse: -6064",
+          "at": "2026-12-16T12:49:57.795Z",
+          "readingsShowWorking": null
+        },
+        {
+          "id": "mr.ab",
+          "label": "Both encoder signals (A and B) switch",
+          "optional": false,
+          "status": "pass",
+          "detail": "A 3158 pulses, B 3158 pulses",
+          "at": "2026-12-16T12:49:57.796Z",
+          "readingsShowWorking": true
+        },
+        {
+          "id": "mr.other",
+          "label": "The encoder on M1 stays still",
+          "optional": false,
+          "status": "pass",
+          "detail": "encoder on M1 moved 0",
+          "at": "2026-12-16T12:49:57.797Z",
+          "readingsShowWorking": null
+        },
+        {
+          "id": "mr.dir",
+          "label": "The shaft turned one way on Forward and the other way on Reverse",
+          "optional": false,
+          "status": "pass",
+          "detail": "confirmed by the tester",
+          "at": "2026-12-16T12:49:59.652Z",
+          "readingsShowWorking": true
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "title": "Servo S1",
+      "part": "Servo on header S1, 5 V from the buck converter",
+      "status": "pass",
+      "note": "Yes, it is moving ",
+      "checks": [
+        {
+          "id": "s1.move",
+          "label": "The servo follows the slider and holds its position",
+          "optional": false,
+          "status": "pass",
+          "detail": "confirmed by the tester",
+          "at": "2026-12-16T12:50:13.780Z",
+          "readingsShowWorking": true
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Servo S2",
+      "part": "Servo on header S2, 5 V from the buck converter",
+      "status": "pass",
+      "note": "Second servo motor did work",
+      "checks": [
+        {
+          "id": "s2.move",
+          "label": "The servo follows the slider and holds its position",
+          "optional": false,
+          "status": "pass",
+          "detail": "confirmed by the tester",
+          "at": "2026-12-16T12:50:30.000Z",
+          "readingsShowWorking": true
+        }
+      ]
+    },
+    {
+      "id": "ir",
+      "title": "IR sensor",
+      "part": "IR sensor on the IR header (IR_OUT to GPIO_1_IN1)",
+      "status": "pass",
+      "note": "",
+      "checks": [
+        {
+          "id": "ir.both",
+          "label": "The output changes when a hand is held in front",
+          "optional": false,
+          "status": "pass",
+          "detail": "211 changes seen",
+          "at": "2026-12-16T12:50:38.957Z",
+          "readingsShowWorking": true
+        }
+      ]
+    },
+    {
+      "id": "rfid",
+      "title": "RFID reader",
+      "part": "RC522 RFID reader on the RFID header of the PCB",
+      "status": "pass",
+      "note": "It is working",
+      "checks": [
+        {
+          "id": "rfid.spi",
+          "label": "The reader answers",
+          "optional": false,
+          "status": "pass",
+          "detail": "chip version 0x92 (MFRC522 v2.0)",
+          "at": "2026-12-16T12:51:13.139Z",
+          "readingsShowWorking": true
+        },
+        {
+          "id": "rfid.card",
+          "label": "A tag is detected (its ID is read)",
+          "optional": false,
+          "status": "pass",
+          "detail": "UID 53 16 C4 D8 95 00 01 (NTAG / Ultralight)",
+          "at": "2026-12-16T12:51:14.930Z",
+          "readingsShowWorking": true
+        },
+        {
+          "id": "rfid.write",
+          "label": "The text is written to the tag",
+          "optional": false,
+          "status": "pass",
+          "detail": "\"LQ TEST 01\" written to tag 53 16 C4 D8 95 00 01",
+          "at": "2026-12-16T12:51:17.190Z",
+          "readingsShowWorking": true
+        },
+        {
+          "id": "rfid.read",
+          "label": "Reading the tag gives back the text that was written",
+          "optional": false,
+          "status": "pass",
+          "detail": "read back \"LQ TEST 01\"",
+          "at": "2026-12-16T12:51:18.763Z",
+          "readingsShowWorking": true
+        }
+      ]
+    },
+    {
+      "id": "nrf",
+      "title": "Radio",
+      "part": "nRF24L01 on the NRF header of the PCB, with a second module on the Arduino Nano",
+      "status": "pass",
+      "note": "Its working",
+      "checks": [
+        {
+          "id": "nrf.spi",
+          "label": "The PCB's radio answers (its settings read back)",
+          "optional": false,
+          "status": "pass",
+          "detail": "CONFIG 0x0E, RF_CH 75, address \"LQBOT\"",
+          "at": "2026-12-16T10:08:51.967Z",
+          "readingsShowWorking": true
+        },
+        {
+          "id": "nrf.tx",
+          "label": "PCB to Arduino: the Arduino acknowledges the packets",
+          "optional": false,
+          "status": "pass",
+          "detail": "11 packets acknowledged, 0 not",
+          "at": "2026-12-16T12:51:57.675Z",
+          "readingsShowWorking": true
+        },
+        {
+          "id": "nrf.txtext",
+          "label": "PCB to Arduino: the Arduino prints the text",
+          "optional": true,
+          "status": "pass",
+          "detail": "the Arduino printed \"HELLO FROM FPGA\"",
+          "at": "2026-12-16T12:51:42.423Z",
+          "readingsShowWorking": true
+        },
+        {
+          "id": "nrf.rx",
+          "label": "Arduino to PCB: the PCB's radio receives the text",
+          "optional": false,
+          "status": "pass",
+          "detail": "51 packets received, last \"HELLO FROM NANO\"",
+          "at": "2026-12-16T12:52:23.789Z",
+          "readingsShowWorking": true
+        }
+      ]
+    }
+  ],
+  "measured": {
+    "startedAt": "2026-12-16T12:16:06.541Z",
+    "samples": 24212,
+    "designVersions": [
+      4
+    ],
+    "sys": {
+      "keyStates": [
+        3,
+        1,
+        2
+      ],
+      "irStates": [
+        0,
+        1
+      ],
+      "irEdgesMax": 236
+    },
+    "adc": [
+      {
+        "min": 450,
+        "max": 1961
+      },
+      {
+        "min": 491,
+        "max": 1952
+      },
+      {
+        "min": 361,
+        "max": 1959
+      },
+      {
+        "min": 897,
+        "max": 1960
+      },
+      {
+        "min": 543,
+        "max": 1951
+      },
+      {
+        "min": 590,
+        "max": 1895
+      },
+      {
+        "min": 630,
+        "max": 1845
+      },
+      {
+        "min": 680,
+        "max": 1816
+      }
+    ],
+    "mot": {
+      "laEdgesMax": 5851,
+      "lbEdgesMax": 5801,
+      "raEdgesMax": 12814,
+      "rbEdgesMax": 13772,
+      "posLMin": -1694,
+      "posLMax": 4940,
+      "posRMin": -6637,
+      "posRMax": 4484,
+      "lGlitchesMax": 70,
+      "rGlitchesMax": 390
+    },
+    "rfid": {
+      "spiOk": true,
+      "versions": [
+        0,
+        146
+      ],
+      "uids": [
+        "5316C4D8950001"
+      ],
+      "texts": [
+        "LQ TEST 01"
+      ],
+      "readsMax": 25,
+      "wrOkMax": 1,
+      "wrFailMax": 0
+    },
+    "nrf": {
+      "regOk": true,
+      "txOkMax": 25,
+      "txFailMax": 76,
+      "rxCountMax": 68,
+      "rxTexts": [
+        "HELLO FROM NANO"
+      ]
+    },
+    "arduino": {
+      "ready": 0,
+      "rxLines": 25,
+      "txLines": 68,
+      "txOkMax": 68,
+      "rxTexts": [
+        "HELLO FROM FPGA"
+      ],
+      "uploads": [
+        "failed: The upload stopped half way (no reply). Press Upload sketch again."
+      ]
+    },
+    "commands": {
+      "link": 5,
+      "refresh": 3,
+      "arduinoUpload": 1,
+      "sys": 149,
+      "motor": 7,
+      "stopAll": 4,
+      "rfid": 2,
+      "serialOpen": 1,
+      "arduino": 4,
+      "nrf": 4
+    },
+    "motorRuns": {
+      "forward": 3,
+      "reverse": 4,
+      "brake": 0,
+      "coast": 0
+    },
+    "servoUs": [
+      1733,
+      1711,
+      1622,
+      1567,
+      1500,
+      1456
+    ],
+    "rgb": [
+      "255/0",
+      "0/255",
+      "255/255"
+    ],
+    "ledModes": [
+      2
+    ],
+    "errors": [
+      "arduinoUpload: The upload stopped half way (no reply). Press Upload sketch again.",
+      "refresh: The specified hardware is not found.\n"
+    ]
+  }
+}

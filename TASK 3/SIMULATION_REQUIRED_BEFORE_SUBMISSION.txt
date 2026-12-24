@@ -1,0 +1,15 @@
+TASK 3B STATUS
+
+The source integration has been repaired, but this ZIP is not yet a verified submission.
+Quartus Prime and ModelSim are not installed in the preparation environment, so no fresh
+Analysis & Synthesis report or RTL simulation transcript could be generated.
+
+Before submission:
+1. Open task3b_pl_riscv_cpu/pl_riscv_cpu.qpf in Quartus.
+2. Run Processing > Start > Start Analysis & Synthesis.
+3. Run Tools > Run Simulation Tool > RTL Simulation.
+4. Confirm the transcript ends with:
+   No errors encountered, congratulations!
+5. Keep output_files/pl_riscv_cpu.map.summary and simulation/modelsim/ in the final ZIP.
+
+Never substitute old Task 2B simulation artifacts or fabricated logs for the Task 3B run.

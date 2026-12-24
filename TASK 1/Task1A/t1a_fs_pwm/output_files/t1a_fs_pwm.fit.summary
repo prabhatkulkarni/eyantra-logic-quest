@@ -1,0 +1,16 @@
+Fitter Status : Successful - Fri Oct  2 05:04:19 2026
+Quartus Prime Version : 20.1.0 Build 711 06/05/2020 SJ Lite Edition
+Revision Name : t1a_fs_pwm
+Top-level Entity Name : t1a_fs_pwm_bdf
+Family : Cyclone IV E
+Device : EP4CE6E22C6
+Timing Models : Final
+Total logic elements : 84 / 6,272 ( 1 % )
+    Total combinational functions : 83 / 6,272 ( 1 % )
+    Dedicated logic registers : 29 / 6,272 ( < 1 % )
+Total registers : 29
+Total pins : 10 / 92 ( 11 % )
+Total virtual pins : 0
+Total memory bits : 0 / 276,480 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 30 ( 0 % )
+Total PLLs : 0 / 2 ( 0 % )

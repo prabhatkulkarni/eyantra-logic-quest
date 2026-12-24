@@ -1,0 +1,35 @@
+// mem_wb_reg.v - MEM/WB Pipeline Register
+
+module mem_wb_reg (
+    input             clk, reset,
+    // Data inputs
+    input      [31:0] ALUResultM, ReadDataM, PCPlus4M,
+    input      [4:0]  RdM,
+    // Control inputs
+    input             RegWriteM,
+    input      [1:0]  ResultSrcM,
+    // Data outputs
+    output reg [31:0] ALUResultW, ReadDataW, PCPlus4W,
+    output reg [4:0]  RdW,
+    // Control outputs
+    output reg        RegWriteW,
+    output reg [1:0]  ResultSrcW
+);
+    always @(posedge clk or posedge reset) begin
+        if (reset) begin
+            ALUResultW <= 32'b0;
+            ReadDataW  <= 32'b0;
+            PCPlus4W   <= 32'b0;
+            RdW        <= 5'b0;
+            RegWriteW  <= 1'b0;
+            ResultSrcW <= 2'b0;
+        end else begin
+            ALUResultW <= ALUResultM;
+            ReadDataW  <= ReadDataM;
+            PCPlus4W   <= PCPlus4M;
+            RdW        <= RdM;
+            RegWriteW  <= RegWriteM;
+            ResultSrcW <= ResultSrcM;
+        end
+    end
+endmodule

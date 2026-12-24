@@ -1,0 +1,402 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+d/home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/simulation/modelsim
+vadder
+Z0 !s110 1791023410
+!i10b 1
+!s100 ^[^_4a]0m_R76SZlKB`023
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I?iGH]oZfb61N]a=aOc0@l1
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 d/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/simulation/modelsim
+Z4 w1791016036
+8/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/adder.v
+F/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/adder.v
+!i122 0
+L0 4 8
+Z5 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z6 !s108 1791023410.000000
+Z7 !s107 /home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/reset_ff.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/reg_file.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/mux4.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/mux3.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/mux2.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/main_decoder.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/imm_extend.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/datapath.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/controller.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/alu_decoder.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/alu.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/adder.v|
+Z8 !s90 -reportprogress|300|-work|work|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/adder.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/alu.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/alu_decoder.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/controller.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/datapath.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/imm_extend.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/main_decoder.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/mux2.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/mux3.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/mux4.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/reg_file.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/reset_ff.v|
+!i113 1
+Z9 o-work work
+Z10 tCvgOpt 0
+valu
+R0
+!i10b 1
+!s100 >i>U4=W2T^PiOdM=[hn8W1
+R1
+IT1GmN8Ld6ai]`fI[gLKUc1
+R2
+R3
+w1791022309
+8/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/alu.v
+F/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/alu.v
+!i122 0
+L0 3 27
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 1
+R9
+R10
+valu_decoder
+R0
+!i10b 1
+!s100 dz<4V3UFBbK8ge90^3`V_1
+R1
+ImVcR[m@=oG=i3]O=GBL?K0
+R2
+R3
+R4
+8/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/alu_decoder.v
+F/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/alu_decoder.v
+!i122 0
+L0 4 28
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 1
+R9
+R10
+vcontroller
+R0
+!i10b 1
+!s100 bEm7Eao]V>6lf=^QLR7H@3
+R1
+Id`Y16S8z9GgDCf3CGH0lm0
+R2
+R3
+R4
+8/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/controller.v
+F/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/controller.v
+!i122 0
+L0 1 33
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 1
+R9
+R10
+vdata_mem
+R0
+!i10b 1
+!s100 Aa<VFjP98=F4n?Slc_<c:3
+R1
+IkkQ35U3TFXcOh=b5]e_^_2
+R2
+R3
+R4
+8/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/data_mem.v
+F/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/data_mem.v
+!i122 1
+L0 4 19
+R5
+r1
+!s85 0
+31
+R6
+Z11 !s107 /home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/t1_riscv_cpu.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/riscv_cpu.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/instr_mem.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/data_mem.v|
+Z12 !s90 -reportprogress|300|-work|work|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/data_mem.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/instr_mem.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/riscv_cpu.v|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/t1_riscv_cpu.v|
+!i113 1
+R9
+R10
+vdatapath
+R0
+!i10b 1
+!s100 cAWncVTk2dS=fbc@zdAid3
+R1
+I[Y97A;P?PzkfTYSee:LNQ3
+R2
+R3
+w1791022454
+8/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/datapath.v
+F/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/datapath.v
+!i122 0
+L0 3 95
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 1
+R9
+R10
+vimm_extend
+R0
+!i10b 1
+!s100 B0Qil1>_7KajT;c@WXkbN2
+R1
+I5LF^9`jVIOgH2lc<k9iTk1
+R2
+R3
+R4
+8/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/imm_extend.v
+F/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/imm_extend.v
+!i122 0
+L0 1 28
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 1
+R9
+R10
+vinstr_mem
+R0
+!i10b 1
+!s100 EM4h;:hKf90e9_IcY<>7C3
+R1
+I1gjco9NYL<bB]UdzX3emL1
+R2
+R3
+R4
+8/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/instr_mem.v
+F/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/instr_mem.v
+!i122 1
+L0 3 19
+R5
+r1
+!s85 0
+31
+R6
+R11
+R12
+!i113 1
+R9
+R10
+vmain_decoder
+R0
+!i10b 1
+!s100 Yl0icdEWPFfk20?2om=8S1
+R1
+Ic4Xgl_QG:W4zd]bQi[hmc1
+R2
+R3
+R4
+8/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/main_decoder.v
+F/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/main_decoder.v
+!i122 0
+L0 1 47
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 1
+R9
+R10
+vmux2
+R0
+!i10b 1
+!s100 7mn9XNz05oSnKYb8e;@Pd2
+R1
+Im[a8i@ahHGE8LinCV>nWK0
+R2
+R3
+R4
+8/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/mux2.v
+F/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/mux2.v
+!i122 0
+Z13 L0 4 9
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 1
+R9
+R10
+vmux3
+R0
+!i10b 1
+!s100 _Kjl@K0@be;nV6DVGLVZD1
+R1
+IMd1H[k3@f]WX;7<Fi3WP93
+R2
+R3
+R4
+8/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/mux3.v
+F/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/mux3.v
+!i122 0
+R13
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 1
+R9
+R10
+vmux4
+R0
+!i10b 1
+!s100 @>I[G6dYngh9XVB721jJ73
+R1
+IJW`GnOz]O58AJz?PJ:@TM0
+R2
+R3
+R4
+8/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/mux4.v
+F/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/mux4.v
+!i122 0
+R13
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 1
+R9
+R10
+vreg_file
+R0
+!i10b 1
+!s100 cd46bA5hAJSZmiVD=nJf40
+R1
+IbihOFRSJP7T[87DL:Uk^=2
+R2
+R3
+R4
+8/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/reg_file.v
+F/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/reg_file.v
+!i122 0
+L0 8 27
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 1
+R9
+R10
+vreset_ff
+R0
+!i10b 1
+!s100 nX8VVMo`T^H4?0=^FBELY1
+R1
+I@Md3`lzmgfzE:`?dY90G;3
+R2
+R3
+R4
+8/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/reset_ff.v
+F/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/components/reset_ff.v
+!i122 0
+L0 4 12
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 1
+R9
+R10
+vriscv_cpu
+R0
+!i10b 1
+!s100 ]3Q>2mNDEe>VWD=GCm=Sb1
+R1
+IOEd2UYT9]^XGS4MDBDNNi3
+R2
+R3
+w1791023212
+8/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/riscv_cpu.v
+F/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/riscv_cpu.v
+!i122 1
+L0 3 61
+R5
+r1
+!s85 0
+31
+R6
+R11
+R12
+!i113 1
+R9
+R10
+vt1_riscv_cpu
+R0
+!i10b 1
+!s100 aDRGf6c9Xk7dIW<FCmbnJ3
+R1
+IJG:Jl3_]D]``CNc?OcCHB1
+R2
+R3
+R4
+8/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/t1_riscv_cpu.v
+F/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/code/t1_riscv_cpu.v
+!i122 1
+L0 3 25
+R5
+r1
+!s85 0
+31
+R6
+R11
+R12
+!i113 1
+R9
+R10
+vtb_1c
+R0
+!i10b 1
+!s100 3@K>g^iC=mMAbMf4GWj4m3
+R1
+ICbV;7^8BV]T7dYLM^Sh;V0
+R2
+R3
+R4
+8/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/.test/tb_1c.v
+F/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/.test/tb_1c.v
+!i122 2
+L0 3 535
+R5
+r1
+!s85 0
+31
+R6
+!s107 /home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/.test/tb_1c.v|
+!s90 -reportprogress|300|-work|work|/home/prabhat-kulkarni/Downloads/lq_6900_task1c/t1_riscv_cpu/.test/tb_1c.v|
+!i113 1
+R9
+R10

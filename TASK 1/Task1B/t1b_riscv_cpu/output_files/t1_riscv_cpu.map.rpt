@@ -1,0 +1,752 @@
+Analysis & Synthesis report for t1_riscv_cpu
+Sat Oct  3 14:07:44 2026
+Quartus Prime Version 20.1.0 Build 711 06/05/2020 SJ Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Analysis & Synthesis Summary
+  3. Analysis & Synthesis Settings
+  4. Parallel Compilation
+  5. Analysis & Synthesis Source Files Read
+  6. Analysis & Synthesis Resource Usage Summary
+  7. Analysis & Synthesis Resource Utilization by Entity
+  8. General Register Statistics
+  9. Multiplexer Restructuring Statistics (Restructuring Performed)
+ 10. Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|reset_ff:pcreg
+ 11. Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|reg_file:rf
+ 12. Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|alu:alu_unit
+ 13. Parameter Settings for User Entity Instance: instr_mem:instrmem
+ 14. Parameter Settings for User Entity Instance: data_mem:datamem
+ 15. Port Connectivity Checks: "riscv_cpu:rvcpu|controller:c"
+ 16. Post-Synthesis Netlist Statistics for Top Partition
+ 17. Elapsed Time Per Partition
+ 18. Analysis & Synthesis Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2020  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details, at
+https://fpgasoftware.intel.com/eula.
+
+
+
++----------------------------------------------------------------------------------+
+; Analysis & Synthesis Summary                                                     ;
++------------------------------------+---------------------------------------------+
+; Analysis & Synthesis Status        ; Successful - Sat Oct  3 14:07:44 2026       ;
+; Quartus Prime Version              ; 20.1.0 Build 711 06/05/2020 SJ Lite Edition ;
+; Revision Name                      ; t1_riscv_cpu                                ;
+; Top-level Entity Name              ; t1_riscv_cpu                                ;
+; Family                             ; Cyclone IV E                                ;
+; Total logic elements               ; 6,203                                       ;
+;     Total combinational functions  ; 3,195                                       ;
+;     Dedicated logic registers      ; 3,104                                       ;
+; Total registers                    ; 3104                                        ;
+; Total pins                         ; 4                                           ;
+; Total virtual pins                 ; 224                                         ;
+; Total memory bits                  ; 0                                           ;
+; Embedded Multiplier 9-bit elements ; 0                                           ;
+; Total PLLs                         ; 0                                           ;
++------------------------------------+---------------------------------------------+
+
+
++------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Settings                                                                              ;
++------------------------------------------------------------------+--------------------+--------------------+
+; Option                                                           ; Setting            ; Default Value      ;
++------------------------------------------------------------------+--------------------+--------------------+
+; Device                                                           ; EP4CE22F17C6       ;                    ;
+; Top-level entity name                                            ; t1_riscv_cpu       ; t1_riscv_cpu       ;
+; Family name                                                      ; Cyclone IV E       ; Cyclone V          ;
+; Use smart compilation                                            ; Off                ; Off                ;
+; Enable parallel Assembler and Timing Analyzer during compilation ; On                 ; On                 ;
+; Enable compact report table                                      ; Off                ; Off                ;
+; Restructure Multiplexers                                         ; Auto               ; Auto               ;
+; Create Debugging Nodes for IP Cores                              ; Off                ; Off                ;
+; Preserve fewer node names                                        ; On                 ; On                 ;
+; Intel FPGA IP Evaluation Mode                                    ; Enable             ; Enable             ;
+; Verilog Version                                                  ; Verilog_2001       ; Verilog_2001       ;
+; VHDL Version                                                     ; VHDL_1993          ; VHDL_1993          ;
+; State Machine Processing                                         ; Auto               ; Auto               ;
+; Safe State Machine                                               ; Off                ; Off                ;
+; Extract Verilog State Machines                                   ; On                 ; On                 ;
+; Extract VHDL State Machines                                      ; On                 ; On                 ;
+; Ignore Verilog initial constructs                                ; Off                ; Off                ;
+; Iteration limit for constant Verilog loops                       ; 5000               ; 5000               ;
+; Iteration limit for non-constant Verilog loops                   ; 250                ; 250                ;
+; Add Pass-Through Logic to Inferred RAMs                          ; On                 ; On                 ;
+; Infer RAMs from Raw Logic                                        ; On                 ; On                 ;
+; Parallel Synthesis                                               ; On                 ; On                 ;
+; DSP Block Balancing                                              ; Auto               ; Auto               ;
+; NOT Gate Push-Back                                               ; On                 ; On                 ;
+; Power-Up Don't Care                                              ; On                 ; On                 ;
+; Remove Redundant Logic Cells                                     ; Off                ; Off                ;
+; Remove Duplicate Registers                                       ; On                 ; On                 ;
+; Ignore CARRY Buffers                                             ; Off                ; Off                ;
+; Ignore CASCADE Buffers                                           ; Off                ; Off                ;
+; Ignore GLOBAL Buffers                                            ; Off                ; Off                ;
+; Ignore ROW GLOBAL Buffers                                        ; Off                ; Off                ;
+; Ignore LCELL Buffers                                             ; Off                ; Off                ;
+; Ignore SOFT Buffers                                              ; On                 ; On                 ;
+; Limit AHDL Integers to 32 Bits                                   ; Off                ; Off                ;
+; Optimization Technique                                           ; Balanced           ; Balanced           ;
+; Carry Chain Length                                               ; 70                 ; 70                 ;
+; Auto Carry Chains                                                ; On                 ; On                 ;
+; Auto Open-Drain Pins                                             ; On                 ; On                 ;
+; Perform WYSIWYG Primitive Resynthesis                            ; Off                ; Off                ;
+; Auto ROM Replacement                                             ; On                 ; On                 ;
+; Auto RAM Replacement                                             ; On                 ; On                 ;
+; Auto DSP Block Replacement                                       ; On                 ; On                 ;
+; Auto Shift Register Replacement                                  ; Auto               ; Auto               ;
+; Allow Shift Register Merging across Hierarchies                  ; Auto               ; Auto               ;
+; Auto Clock Enable Replacement                                    ; On                 ; On                 ;
+; Strict RAM Replacement                                           ; Off                ; Off                ;
+; Allow Synchronous Control Signals                                ; On                 ; On                 ;
+; Force Use of Synchronous Clear Signals                           ; Off                ; Off                ;
+; Auto RAM Block Balancing                                         ; On                 ; On                 ;
+; Auto RAM to Logic Cell Conversion                                ; Off                ; Off                ;
+; Auto Resource Sharing                                            ; Off                ; Off                ;
+; Allow Any RAM Size For Recognition                               ; Off                ; Off                ;
+; Allow Any ROM Size For Recognition                               ; Off                ; Off                ;
+; Allow Any Shift Register Size For Recognition                    ; Off                ; Off                ;
+; Use LogicLock Constraints during Resource Balancing              ; On                 ; On                 ;
+; Ignore translate_off and synthesis_off directives                ; Off                ; Off                ;
+; Timing-Driven Synthesis                                          ; On                 ; On                 ;
+; Report Parameter Settings                                        ; On                 ; On                 ;
+; Report Source Assignments                                        ; On                 ; On                 ;
+; Report Connectivity Checks                                       ; On                 ; On                 ;
+; Ignore Maximum Fan-Out Assignments                               ; Off                ; Off                ;
+; Synchronization Register Chain Length                            ; 2                  ; 2                  ;
+; Power Optimization During Synthesis                              ; Normal compilation ; Normal compilation ;
+; HDL message level                                                ; Level2             ; Level2             ;
+; Suppress Register Optimization Related Messages                  ; Off                ; Off                ;
+; Number of Removed Registers Reported in Synthesis Report         ; 5000               ; 5000               ;
+; Number of Swept Nodes Reported in Synthesis Report               ; 5000               ; 5000               ;
+; Number of Inverted Registers Reported in Synthesis Report        ; 100                ; 100                ;
+; Clock MUX Protection                                             ; On                 ; On                 ;
+; Auto Gated Clock Conversion                                      ; Off                ; Off                ;
+; Block Design Naming                                              ; Auto               ; Auto               ;
+; SDC constraint protection                                        ; Off                ; Off                ;
+; Synthesis Effort                                                 ; Auto               ; Auto               ;
+; Shift Register Replacement - Allow Asynchronous Clear Signal     ; On                 ; On                 ;
+; Pre-Mapping Resynthesis Optimization                             ; Off                ; Off                ;
+; Analysis & Synthesis Message Level                               ; Medium             ; Medium             ;
+; Disable Register Merging Across Hierarchies                      ; Auto               ; Auto               ;
+; Resource Aware Inference For Block RAM                           ; On                 ; On                 ;
++------------------------------------------------------------------+--------------------+--------------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 24          ;
+; Maximum allowed            ; 16          ;
+;                            ;             ;
+; Average used               ; 1.01        ;
+; Maximum used               ; 16          ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     Processor 1            ; 100.0%      ;
+;     Processor 2            ;   0.1%      ;
+;     Processor 3            ;   0.1%      ;
+;     Processor 4            ;   0.1%      ;
+;     Processor 5            ;   0.1%      ;
+;     Processor 6            ;   0.1%      ;
+;     Processor 7            ;   0.1%      ;
+;     Processor 8            ;   0.1%      ;
+;     Processors 9-16        ;   0.1%      ;
++----------------------------+-------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Source Files Read                                                                                                                                                                   ;
++----------------------------------+-----------------+---------------------------------------------+---------------------------------------------------------------------------------------------+---------+
+; File Name with User-Entered Path ; Used in Netlist ; File Type                                   ; File Name with Absolute Path                                                                ; Library ;
++----------------------------------+-----------------+---------------------------------------------+---------------------------------------------------------------------------------------------+---------+
+; code/t1_riscv_cpu.v              ; yes             ; User Verilog HDL File                       ; /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v            ;         ;
+; code/riscv_cpu.v                 ; yes             ; User Verilog HDL File                       ; /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/riscv_cpu.v               ;         ;
+; code/instr_mem.v                 ; yes             ; User Verilog HDL File                       ; /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/instr_mem.v               ;         ;
+; code/data_mem.v                  ; yes             ; User Verilog HDL File                       ; /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/data_mem.v                ;         ;
+; code/components/reset_ff.v       ; yes             ; User Verilog HDL File                       ; /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/reset_ff.v     ;         ;
+; code/components/reg_file.v       ; yes             ; User Verilog HDL File                       ; /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/reg_file.v     ;         ;
+; code/components/main_decoder.v   ; yes             ; User Verilog HDL File                       ; /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/main_decoder.v ;         ;
+; code/components/imm_extend.v     ; yes             ; User Verilog HDL File                       ; /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/imm_extend.v   ;         ;
+; code/components/datapath.v       ; yes             ; User Verilog HDL File                       ; /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/datapath.v     ;         ;
+; code/components/controller.v     ; yes             ; User Verilog HDL File                       ; /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/controller.v   ;         ;
+; code/components/alu_decoder.v    ; yes             ; User Verilog HDL File                       ; /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/alu_decoder.v  ;         ;
+; code/components/alu.v            ; yes             ; User Verilog HDL File                       ; /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/alu.v          ;         ;
+; code/rv32i_test_1b.hex           ; yes             ; Auto-Found Hexadecimal (Intel-Format) File  ; /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/rv32i_test_1b.hex         ;         ;
++----------------------------------+-----------------+---------------------------------------------+---------------------------------------------------------------------------------------------+---------+
+
+
++---------------------------------------------------------+
+; Analysis & Synthesis Resource Usage Summary             ;
++---------------------------------------------+-----------+
+; Resource                                    ; Usage     ;
++---------------------------------------------+-----------+
+; Estimated Total logic elements              ; 6,203     ;
+;                                             ;           ;
+; Total combinational functions               ; 3195      ;
+; Logic element usage by number of LUT inputs ;           ;
+;     -- 4 input functions                    ; 2758      ;
+;     -- 3 input functions                    ; 298       ;
+;     -- <=2 input functions                  ; 139       ;
+;                                             ;           ;
+; Logic elements by mode                      ;           ;
+;     -- normal mode                          ; 3011      ;
+;     -- arithmetic mode                      ; 184       ;
+;                                             ;           ;
+; Total registers                             ; 3104      ;
+;     -- Dedicated logic registers            ; 3104      ;
+;     -- I/O registers                        ; 0         ;
+;                                             ;           ;
+; Virtual pins                                ; 224       ;
+; I/O pins                                    ; 4         ;
+;                                             ;           ;
+; Embedded Multiplier 9-bit elements          ; 0         ;
+;                                             ;           ;
+; Maximum fan-out node                        ; clk~input ;
+; Maximum fan-out                             ; 3104      ;
+; Total fan-out                               ; 21742     ;
+; Average fan-out                             ; 3.33      ;
++---------------------------------------------+-----------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Resource Utilization by Entity                                                                                                                                                                                              ;
++----------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+------------------------------------------------------------+--------------+--------------+
+; Compilation Hierarchy Node ; Combinational ALUTs ; Dedicated Logic Registers ; Memory Bits ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; Full Hierarchy Name                                        ; Entity Name  ; Library Name ;
++----------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+------------------------------------------------------------+--------------+--------------+
+; |t1_riscv_cpu              ; 3195 (70)           ; 3104 (0)                  ; 0           ; 0            ; 0       ; 0         ; 4    ; 224          ; |t1_riscv_cpu                                              ; t1_riscv_cpu ; work         ;
+;    |data_mem:datamem|      ; 1424 (1424)         ; 2048 (2048)               ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |t1_riscv_cpu|data_mem:datamem                             ; data_mem     ; work         ;
+;    |instr_mem:instrmem|    ; 66 (66)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |t1_riscv_cpu|instr_mem:instrmem                           ; instr_mem    ; work         ;
+;    |riscv_cpu:rvcpu|       ; 1635 (0)            ; 1056 (0)                  ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |t1_riscv_cpu|riscv_cpu:rvcpu                              ; riscv_cpu    ; work         ;
+;       |controller:c|       ; 28 (13)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |t1_riscv_cpu|riscv_cpu:rvcpu|controller:c                 ; controller   ; work         ;
+;          |alu_decoder:ad|  ; 6 (6)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |t1_riscv_cpu|riscv_cpu:rvcpu|controller:c|alu_decoder:ad  ; alu_decoder  ; work         ;
+;          |main_decoder:md| ; 9 (9)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |t1_riscv_cpu|riscv_cpu:rvcpu|controller:c|main_decoder:md ; main_decoder ; work         ;
+;       |datapath:dp|        ; 1607 (257)          ; 1056 (0)                  ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |t1_riscv_cpu|riscv_cpu:rvcpu|datapath:dp                  ; datapath     ; work         ;
+;          |alu:alu_unit|    ; 207 (207)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |t1_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|alu:alu_unit     ; alu          ; work         ;
+;          |imm_extend:ext|  ; 35 (35)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |t1_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|imm_extend:ext   ; imm_extend   ; work         ;
+;          |reg_file:rf|     ; 1078 (1078)         ; 1024 (1024)               ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |t1_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|reg_file:rf      ; reg_file     ; work         ;
+;          |reset_ff:pcreg|  ; 30 (30)             ; 32 (32)                   ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |t1_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|reset_ff:pcreg   ; reset_ff     ; work         ;
++----------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+------------------------------------------------------------+--------------+--------------+
+Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
+
+
++------------------------------------------------------+
+; General Register Statistics                          ;
++----------------------------------------------+-------+
+; Statistic                                    ; Value ;
++----------------------------------------------+-------+
+; Total registers                              ; 3104  ;
+; Number of registers using Synchronous Clear  ; 0     ;
+; Number of registers using Synchronous Load   ; 30    ;
+; Number of registers using Asynchronous Clear ; 32    ;
+; Number of registers using Asynchronous Load  ; 0     ;
+; Number of registers using Clock Enable       ; 3074  ;
+; Number of registers using Preset             ; 0     ;
++----------------------------------------------+-------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Multiplexer Restructuring Statistics (Restructuring Performed)                                                                                                               ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+----------------------------------------------------------------+
+; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output                                     ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+----------------------------------------------------------------+
+; 3:1                ; 30 bits   ; 60 LEs        ; 60 LEs               ; 0 LEs                  ; Yes        ; |t1_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|reset_ff:pcreg|q[15] ;
+; 8:1                ; 31 bits   ; 155 LEs       ; 93 LEs               ; 62 LEs                 ; No         ; |t1_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|alu:alu_unit|Mux0    ;
+; 5:1                ; 32 bits   ; 96 LEs        ; 96 LEs               ; 0 LEs                  ; No         ; |t1_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|Mux14                ;
+; 4:1                ; 8 bits    ; 16 LEs        ; 16 LEs               ; 0 LEs                  ; No         ; |t1_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|imm_extend:ext|Mux4  ;
+; 4:1                ; 4 bits    ; 8 LEs         ; 8 LEs                ; 0 LEs                  ; No         ; |t1_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|imm_extend:ext|Mux23 ;
+; 6:1                ; 7 bits    ; 28 LEs        ; 14 LEs               ; 14 LEs                 ; No         ; |t1_riscv_cpu|riscv_cpu:rvcpu|datapath:dp|imm_extend:ext|Mux11 ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+----------------------------------------------------------------+
+
+
++-----------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|reset_ff:pcreg ;
++----------------+-------+----------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                           ;
++----------------+-------+----------------------------------------------------------------+
+; WIDTH          ; 32    ; Signed Integer                                                 ;
++----------------+-------+----------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++--------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|reg_file:rf ;
++----------------+-------+-------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                        ;
++----------------+-------+-------------------------------------------------------------+
+; DATA_WIDTH     ; 32    ; Signed Integer                                              ;
++----------------+-------+-------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++---------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: riscv_cpu:rvcpu|datapath:dp|alu:alu_unit ;
++----------------+-------+--------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                         ;
++----------------+-------+--------------------------------------------------------------+
+; WIDTH          ; 32    ; Signed Integer                                               ;
++----------------+-------+--------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-----------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: instr_mem:instrmem ;
++----------------+-------+----------------------------------------+
+; Parameter Name ; Value ; Type                                   ;
++----------------+-------+----------------------------------------+
+; DATA_WIDTH     ; 32    ; Signed Integer                         ;
+; ADDR_WIDTH     ; 32    ; Signed Integer                         ;
+; MEM_SIZE       ; 512   ; Signed Integer                         ;
++----------------+-------+----------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++---------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: data_mem:datamem ;
++----------------+-------+--------------------------------------+
+; Parameter Name ; Value ; Type                                 ;
++----------------+-------+--------------------------------------+
+; DATA_WIDTH     ; 32    ; Signed Integer                       ;
+; ADDR_WIDTH     ; 32    ; Signed Integer                       ;
+; MEM_SIZE       ; 64    ; Signed Integer                       ;
++----------------+-------+--------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "riscv_cpu:rvcpu|controller:c"                                                       ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; Port ; Type   ; Severity ; Details                                                                             ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+; Jump ; Output ; Info     ; Connected to dangling logic. Logic that only feeds a dangling port will be removed. ;
++------+--------+----------+-------------------------------------------------------------------------------------+
+
+
++-----------------------------------------------------+
+; Post-Synthesis Netlist Statistics for Top Partition ;
++-----------------------+-----------------------------+
+; Type                  ; Count                       ;
++-----------------------+-----------------------------+
+; boundary_port         ; 228                         ;
+; cycloneiii_ff         ; 3104                        ;
+;     CLR SLD           ; 30                          ;
+;     ENA               ; 3072                        ;
+;     ENA CLR           ; 2                           ;
+; cycloneiii_lcell_comb ; 3195                        ;
+;     arith             ; 184                         ;
+;         2 data inputs ; 29                          ;
+;         3 data inputs ; 155                         ;
+;     normal            ; 3011                        ;
+;         1 data inputs ; 1                           ;
+;         2 data inputs ; 109                         ;
+;         3 data inputs ; 143                         ;
+;         4 data inputs ; 2758                        ;
+;                       ;                             ;
+; Max LUT depth         ; 20.40                       ;
+; Average LUT depth     ; 12.73                       ;
++-----------------------+-----------------------------+
+
+
++-------------------------------+
+; Elapsed Time Per Partition    ;
++----------------+--------------+
+; Partition Name ; Elapsed Time ;
++----------------+--------------+
+; Top            ; 00:00:05     ;
++----------------+--------------+
+
+
++-------------------------------+
+; Analysis & Synthesis Messages ;
++-------------------------------+
+Info: *******************************************************************
+Info: Running Quartus Prime Analysis & Synthesis
+    Info: Version 20.1.0 Build 711 06/05/2020 SJ Lite Edition
+    Info: Processing started: Sat Oct  3 14:07:34 2026
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off t1_riscv_cpu -c t1_riscv_cpu
+Warning (18236): Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.
+Info (20030): Parallel compilation is enabled and will use 16 of the 16 processors detected
+Info (12021): Found 1 design units, including 1 entities, in source file code/t1_riscv_cpu.v
+    Info (12023): Found entity 1: t1_riscv_cpu File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 3
+Info (12021): Found 1 design units, including 1 entities, in source file code/riscv_cpu.v
+    Info (12023): Found entity 1: riscv_cpu File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/riscv_cpu.v Line: 3
+Info (12021): Found 1 design units, including 1 entities, in source file code/instr_mem.v
+    Info (12023): Found entity 1: instr_mem File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/instr_mem.v Line: 3
+Info (12021): Found 1 design units, including 1 entities, in source file code/data_mem.v
+    Info (12023): Found entity 1: data_mem File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/data_mem.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/reset_ff.v
+    Info (12023): Found entity 1: reset_ff File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/reset_ff.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/reg_file.v
+    Info (12023): Found entity 1: reg_file File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/reg_file.v Line: 8
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/mux4.v
+    Info (12023): Found entity 1: mux4 File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/mux4.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/mux3.v
+    Info (12023): Found entity 1: mux3 File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/mux3.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/mux2.v
+    Info (12023): Found entity 1: mux2 File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/mux2.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/main_decoder.v
+    Info (12023): Found entity 1: main_decoder File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/main_decoder.v Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/imm_extend.v
+    Info (12023): Found entity 1: imm_extend File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/imm_extend.v Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/datapath.v
+    Info (12023): Found entity 1: datapath File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/datapath.v Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/controller.v
+    Info (12023): Found entity 1: controller File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/controller.v Line: 1
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/alu_decoder.v
+    Info (12023): Found entity 1: alu_decoder File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/alu_decoder.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/alu.v
+    Info (12023): Found entity 1: alu File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/alu.v Line: 3
+Info (12021): Found 1 design units, including 1 entities, in source file code/components/adder.v
+    Info (12023): Found entity 1: adder File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/adder.v Line: 4
+Info (12127): Elaborating entity "t1_riscv_cpu" for the top level hierarchy
+Warning (10230): Verilog HDL assignment warning at t1_riscv_cpu.v(23): truncated value with size 32 to match size of target (1) File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 23
+Info (12128): Elaborating entity "riscv_cpu" for hierarchy "riscv_cpu:rvcpu" File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 19
+Info (12128): Elaborating entity "controller" for hierarchy "riscv_cpu:rvcpu|controller:c" File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/riscv_cpu.v Line: 35
+Info (12128): Elaborating entity "main_decoder" for hierarchy "riscv_cpu:rvcpu|controller:c|main_decoder:md" File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/controller.v Line: 29
+Warning (10270): Verilog HDL Case Statement warning at main_decoder.v(17): incomplete case statement has no default case item File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/main_decoder.v Line: 17
+Info (12128): Elaborating entity "alu_decoder" for hierarchy "riscv_cpu:rvcpu|controller:c|alu_decoder:ad" File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/controller.v Line: 30
+Info (12128): Elaborating entity "datapath" for hierarchy "riscv_cpu:rvcpu|datapath:dp" File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/riscv_cpu.v Line: 53
+Info (12128): Elaborating entity "reset_ff" for hierarchy "riscv_cpu:rvcpu|datapath:dp|reset_ff:pcreg" File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/datapath.v Line: 32
+Info (12128): Elaborating entity "reg_file" for hierarchy "riscv_cpu:rvcpu|datapath:dp|reg_file:rf" File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/datapath.v Line: 34
+Info (12128): Elaborating entity "imm_extend" for hierarchy "riscv_cpu:rvcpu|datapath:dp|imm_extend:ext" File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/datapath.v Line: 36
+Info (12128): Elaborating entity "alu" for hierarchy "riscv_cpu:rvcpu|datapath:dp|alu:alu_unit" File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/datapath.v Line: 39
+Info (12128): Elaborating entity "instr_mem" for hierarchy "instr_mem:instrmem" File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 20
+Warning (10850): Verilog HDL warning at instr_mem.v(13): number of words (25) in memory file does not match the number of elements in the address range [0:511] File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/instr_mem.v Line: 13
+Warning (10030): Net "instr_ram.data_a" at instr_mem.v(9) has no driver or initial value, using a default initial value '0' File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/instr_mem.v Line: 9
+Warning (10030): Net "instr_ram.waddr_a" at instr_mem.v(9) has no driver or initial value, using a default initial value '0' File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/instr_mem.v Line: 9
+Warning (10030): Net "instr_ram.we_a" at instr_mem.v(9) has no driver or initial value, using a default initial value '0' File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/instr_mem.v Line: 9
+Info (12128): Elaborating entity "data_mem" for hierarchy "data_mem:datamem" File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 21
+Info (276014): Found 2 instances of uninferred RAM logic
+    Info (276007): RAM logic "riscv_cpu:rvcpu|datapath:dp|reg_file:rf|reg_file_arr" is uninferred due to asynchronous read logic File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/components/reg_file.v Line: 16
+    Info (276007): RAM logic "data_mem:datamem|data_ram" is uninferred due to asynchronous read logic File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/data_mem.v Line: 11
+Warning (127007): Memory Initialization File or Hexadecimal (Intel-Format) File "/home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/db/t1_riscv_cpu.ram0_instr_mem_8ff0214b.hdl.mif" contains "don't care" values -- overwriting them with 0s
+Info (286030): Timing-Driven Synthesis is running
+Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
+    Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
+Info (15717): Design contains 224 virtual pins; timing numbers associated with paths containing virtual pins are estimates
+    Info (15719): Pin "WriteData[0]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[1]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[2]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[3]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[4]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[5]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[6]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[7]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[8]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[9]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[10]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[11]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[12]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[13]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[14]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[15]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[16]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[17]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[18]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[19]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[20]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[21]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[22]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[23]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[24]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[25]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[26]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[27]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[28]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[29]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[30]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "WriteData[31]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[0]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[1]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[2]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[3]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[4]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[5]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[6]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[7]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[8]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[9]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[10]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[11]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[12]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[13]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[14]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[15]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[16]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[17]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[18]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[19]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[20]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[21]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[22]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[23]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[24]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[25]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[26]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[27]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[28]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[29]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[30]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "DataAdr[31]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[0]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[1]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[2]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[3]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[4]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[5]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[6]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[7]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[8]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[9]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[10]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[11]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[12]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[13]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[14]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[15]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[16]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[17]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[18]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[19]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[20]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[21]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[22]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[23]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[24]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[25]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[26]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[27]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[28]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[29]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[30]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "ReadData[31]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 8
+    Info (15719): Pin "PC[0]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[1]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[2]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[3]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[4]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[5]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[6]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[7]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[8]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[9]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[10]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[11]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[12]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[13]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[14]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[15]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[16]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[17]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[18]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[19]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[20]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[21]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[22]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[23]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[24]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[25]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[26]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[27]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[28]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[29]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[30]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "PC[31]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 9
+    Info (15719): Pin "Result[0]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[1]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[2]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[3]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[4]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[5]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[6]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[7]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[8]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[9]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[10]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[11]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[12]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[13]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[14]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[15]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[16]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[17]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[18]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[19]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[20]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[21]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[22]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[23]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[24]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[25]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[26]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[27]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[28]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[29]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[30]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15719): Pin "Result[31]" is virtual output pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 10
+    Info (15718): Pin "Ext_WriteData[0]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[1]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[2]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[3]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[4]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[5]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[6]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[7]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[8]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[9]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[10]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[11]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[12]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[13]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[14]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[15]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[16]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[17]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[18]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[19]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[20]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[21]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[22]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[23]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[24]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[25]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[26]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[27]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[28]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[29]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[30]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_WriteData[31]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[0]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[1]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[2]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[3]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[4]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[5]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[6]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[7]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[8]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[9]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[10]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[11]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[12]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[13]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[14]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[15]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[16]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[17]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[18]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[19]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[20]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[21]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[22]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[23]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[24]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[25]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[26]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[27]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[28]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[29]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[30]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+    Info (15718): Pin "Ext_DataAdr[31]" is virtual input pin File: /home/prabhat-kulkarni/Downloads/lq_6900_task1b/t1_riscv_cpu/code/t1_riscv_cpu.v Line: 6
+Warning (15752): Ignored 68 Virtual Pin logic option assignments
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~56"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~57"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~58"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~59"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~60"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~61"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~62"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~63"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~0"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~1"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~2"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~3"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~4"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~5"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~6"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~7"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~8"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~9"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~10"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~11"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~12"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~13"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~14"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~15"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~16"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~17"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~18"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~19"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~20"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~21"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~22"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~23"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~24"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~25"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~26"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~27"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~28"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~29"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~30"
+    Warning (15720): Ignored Virtual Pin assignment to node "DataAdr~31"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~64"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~65"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~66"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~67"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~68"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~69"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~70"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~71"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~72"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~73"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~74"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~75"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~76"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~77"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~78"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~79"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~80"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~81"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~82"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~83"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~84"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~85"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~86"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~87"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~88"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~89"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~90"
+    Warning (15720): Ignored Virtual Pin assignment to node "WriteData~91"
+Info (21057): Implemented 6495 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 3 input pins
+    Info (21059): Implemented 1 output pins
+    Info (21061): Implemented 6491 logic cells
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 77 warnings
+    Info: Peak virtual memory: 512 megabytes
+    Info: Processing ended: Sat Oct  3 14:07:44 2026
+    Info: Elapsed time: 00:00:10
+    Info: Total CPU time (on all processors): 00:00:19
+
+
