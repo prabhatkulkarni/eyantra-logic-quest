@@ -1,1 +1,0 @@
-Warning (10268): Verilog HDL information at alu.v(11): always construct contains both blocking and non-blocking assignments File: /home/prabhat-kulkarni/Project/FPGA/lq_6900_task1b/t1_riscv_cpu/code/components/alu.v Line: 11
