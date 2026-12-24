@@ -38,12 +38,15 @@ The official rules and task instructions are in the theme book on the e-Yantra p
 - `riscv64-unknown-elf-gcc` for the C program
 - DE0-Nano board (Cyclone IV E, EP4CE22)
 
-## Credits
+## Team
 
-**Team 6900**
+**Team 6900 — National Institute of Technology Goa (NIT Goa)**
 
-- [Prabhat Kulkarni](https://github.com/prabhatkulkarni), NIT Goa
-
-<!-- Add each teammate as: - [Name](https://github.com/username), college: tasks they worked on -->
+| Team member | GitHub |
+|---|---|
+| Prabhat Kulkarni | [@prabhatkulkarni](https://github.com/prabhatkulkarni) |
+| Aarush Akshit | [@anonymous-del-14](https://github.com/anonymous-del-14) |
+| Neeraj G | [@ece1033-NeerajG](https://github.com/ece1033-NeerajG) |
+| Vikhyat Jahade | [@vikhyatjahade0808](https://github.com/vikhyatjahade0808) |
 
 **Competition material:** theme design, task boilerplate and testbenches are by [e-Yantra, IIT Bombay](https://e-yantra.org).
